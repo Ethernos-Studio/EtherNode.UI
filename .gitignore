@@ -1,0 +1,180 @@
+# =============================================================================
+# Dependencies
+# =============================================================================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =============================================================================
+# Build Outputs
+# =============================================================================
+
+# Frontend build
+frontend/dist/
+frontend/build/
+
+# Backend build
+backend/build/
+backend/dist/
+
+# =============================================================================
+# Environment Variables
+# =============================================================================
+
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# =============================================================================
+# IDE and Editor
+# =============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# =============================================================================
+# Operating System
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# =============================================================================
+# Logs and Databases
+# =============================================================================
+
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# Testing and Coverage
+# =============================================================================
+
+coverage/
+.nyc_output/
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+htmlcov/
+
+# =============================================================================
+# Project Data (keep directory structure, ignore content)
+# =============================================================================
+
+backend/projects/*/
+!backend/projects/.gitkeep
+
+# Uploaded files
+backend/projects/*/files/*
+!backend/projects/*/files/.gitkeep
+
+# =============================================================================
+# Temporary Files
+# =============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.cache/
+
+# =============================================================================
+# Misc
+# =============================================================================
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettiercache
+
+# Vite
+.vite/
+
+# Local Netlify folder
+.netlify
